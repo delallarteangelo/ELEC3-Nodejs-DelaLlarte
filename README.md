@@ -1,6 +1,6 @@
 # ELEC3 - Node.js Programming
 
-**Student** Name:ANGELO V. DELALLARTE
+**Student Name:** Angelo V. Dela Llarte
 **Section:** IV-BSIT-A
 **Course:** ELEC3 - Node.js Programming
 
@@ -8,17 +8,18 @@
 
 This repository contains my Node.js programming activities. Each activity demonstrates different concepts, including project setup, package management, modules, file handling, server creation, API development, and middleware.
 
-The activities are organized into two sets using separate Git branches.
+The activities are organized into two sets, each in its own folder on the `main` branch.
 
 ## Set 1 - Basic Node.js Activities
 
-**Branch:** `set1`
+**Folder:** `set1`
 
 | Activity | Description | Folder |
 |---|---|---|
-| N1 - Project Setup and Package Management | Setting up a Node.js project, using npm, and managing packages. | [Open N1](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n1-setup) |
-| N2 - Calculator Using Modules | Creating a calculator using separate JavaScript modules and functions. | [Open N2](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n2-calculator) |
-| N3 - File Manager | Performing file operations such as creating, reading, updating, and deleting files using Node.js. | [Open N3](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n3-file-manager) |
+| N1 - Project Setup and Package Management | Setting up a Node.js project, using npm, and managing packages. | [Open N1](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n1-setup) |
+| N2 - Calculator Using Modules | Creating a calculator using separate JavaScript modules and functions. | [Open N2](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n2-calculator) |
+| N3 - File Manager | Performing file operations such as creating, reading, updating, and deleting files using Node.js. | [Open N3](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n3-file-manager) |
+
 
 
 ## How to Run the Activities
@@ -36,19 +37,15 @@ The activities are organized into two sets using separate Git branches.
    cd ELEC3-Nodejs-DelaLlarte
    ```
 
-4. Switch to the branch containing the activity you want to run.
-
-   For Set 1:
-
-   ```bash
-   git switch set1
-   ```
-
-
-5. Open the activity folder and install dependencies if required:
+4. Open the activity folder you want to run. For example:
 
    ```bash
    cd set1/n3-file-manager
+   ```
+
+5. Install dependencies if required:
+
+   ```bash
    npm install
    ```
 
@@ -64,9 +61,10 @@ The activities are organized into two sets using separate Git branches.
 
 Each activity has a dedicated `screenshots` folder containing screenshots of the program execution and required outputs.
 
-- N1: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n1-setup/Screenshots)
-- N2: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n2-calculator/Screenshots)
-- N3: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n3-file-manager/Screenshots)
+- N1: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n1-setup/Screenshots)
+- N2: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n2-calculator/Screenshots)
+- N3: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n3-file-manager/Screenshots)
+-
 ## Technologies Used
 
 - Node.js
@@ -76,5 +74,5 @@ Each activity has a dedicated `screenshots` folder containing screenshots of the
 - GitHub
 - Visual Studio Code
 
-**Submitted by:** ANGELO V. DELA LLARTE
+**Submitted by:** Angelo V. Dela Llarte
 **Section:** IV-BSIT-A
