@@ -1,6 +1,6 @@
 # ELEC3 - Node.js Programming
 
-**Student Name:ANGELO V. DELALLARTE
+**Student** Name:ANGELO V. DELALLARTE
 **Section:** IV-BSIT-A
 **Course:** ELEC3 - Node.js Programming
 
@@ -64,9 +64,9 @@ The activities are organized into two sets using separate Git branches.
 
 Each activity has a dedicated `screenshots` folder containing screenshots of the program execution and required outputs.
 
-- N1: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n1-setup/screenshots)
-- N2: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n2-calculator/screenshots)
-- N3: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n3-file-manager/screenshots)
+- N1: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n1-setup/Screenshots)
+- N2: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n2-calculator/Screenshots)
+- N3: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/set1/set1/n3-file-manager/Screenshots)
 ## Technologies Used
 
 - Node.js
