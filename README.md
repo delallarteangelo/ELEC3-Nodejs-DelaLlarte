@@ -1,6 +1,6 @@
 # ELEC3 - Node.js Programming
 
-**Student Name:** Angelo V. Dela Llarte
+**Student Name:** ANGELO V. DELA LLARTE
 **Section:** IV-BSIT-A
 **Course:** ELEC3 - Node.js Programming
 
@@ -20,7 +20,15 @@ The activities are organized into two sets, each in its own folder on the `main`
 | N2 - Calculator Using Modules | Creating a calculator using separate JavaScript modules and functions. | [Open N2](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n2-calculator) |
 | N3 - File Manager | Performing file operations such as creating, reading, updating, and deleting files using Node.js. | [Open N3](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n3-file-manager) |
 
+## Set 2 - Advanced Node.js Activities
 
+**Folder:** `set2`
+
+| Activity | Description | Folder |
+|---|---|---|
+| N4 - Basic HTTP Server | Building a basic web server with the built-in `http` module, with different pages and a 404 response. | [Open N4](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n4-server) |
+| N5 - REST-style API | Creating a students API with GET, POST, PUT, and DELETE endpoints using JSON data. | [Open N5](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n5-api) |
+| N6 - Middleware and API Testing | Adding custom logger and JSON middleware to the API and testing every endpoint. | [Open N6](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n6-middleware) |
 
 ## How to Run the Activities
 
@@ -37,34 +45,37 @@ The activities are organized into two sets, each in its own folder on the `main`
    cd ELEC3-Nodejs-DelaLlarte
    ```
 
-4. Open the activity folder you want to run. For example:
+4. Open the activity folder and install dependencies if required:
 
    ```bash
-   cd set1/n3-file-manager
-   ```
-
-5. Install dependencies if required:
-
-   ```bash
+   cd set1/n1-setup
    npm install
    ```
 
-6. Run the activity using the appropriate command, such as:
+5. Run the activity with its command:
 
-   ```bash
-   node index.js
-   ```
+| Activity | Command |
+|---|---|
+| N1 | `cd set1/n1-setup` then `npm install` then `node index.js` |
+| N2 | `cd set1/n2-calculator` then `node index.js` |
+| N3 | `cd set1/n3-file-manager` then `node index.js` |
+| N4 | `cd set2/n4-server` then `node index.js` (opens at `http://localhost:8000`) |
+| N5 | `cd set2/n5-api` then `node index.js` (opens at `http://localhost:3000/api/students`) |
+| N6 | `cd set2/n6-middleware` then `node index.js` (opens at `http://localhost:3000/api/students`) |
 
-> **Note:** Some activities may have their own specific instructions or npm scripts. Check the activity folder for its README or `package.json`.
+> **Note:** Some activities may have their own specific instructions or npm scripts. Check the activity folder for its README or `package.json`. N5 and N6 both use port 3000, so stop one server (Ctrl + C) before starting the other.
 
 ## Screenshots
 
-Each activity has a dedicated `screenshots` folder containing screenshots of the program execution and required outputs.
+Each activity has a dedicated `Screenshots` folder containing screenshots of the program execution and required outputs.
 
 - N1: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n1-setup/Screenshots)
 - N2: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n2-calculator/Screenshots)
 - N3: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set1/n3-file-manager/Screenshots)
--
+- N4: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n4-server/Screenshots)
+- N5: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n5-api/Screenshots)
+- N6: [View Screenshots](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n6-middleware/Screenshots)
+
 ## Technologies Used
 
 - Node.js
@@ -73,6 +84,7 @@ Each activity has a dedicated `screenshots` folder containing screenshots of the
 - Git
 - GitHub
 - Visual Studio Code
+- Postman
 
-**Submitted by:** Angelo V. Dela Llarte
+**Submitted by:** ANGELO V. DELA LLARTE
 **Section:** IV-BSIT-A
