@@ -1,3 +1,12 @@
+
+/*
+ * Full Name: Angelo V. Dela Llarte
+ * Section: IV-BSIT-A
+ * Activity Code: N5: REST-style API
+ * Date: November 29, 2026
+ */
+
+
 const http = require('http');
 
 const PORT = 3000;
