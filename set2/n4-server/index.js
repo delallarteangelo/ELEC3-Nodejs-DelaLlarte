@@ -1,3 +1,12 @@
+
+/*
+ * Full Name: Angelo V. Dela Llarte
+ * Section: IV-BSIT-A
+ * Activity Code: N4: Basic HTTP Server
+ * Date: November 29, 2026
+ */
+
+// Node.js server using the built-in http module
 const http = require('http');
 
 const PORT = 8000;
@@ -6,6 +15,7 @@ const PORT = 8000;
 const STUDENT_NAME = 'Angelo V. Dela Llarte';
 const SECTION = 'IV-BSIT-A';
 
+// function to generate HTML pages
 function page(title, body) {
   return `<!DOCTYPE html>
 <html lang="en">
@@ -20,7 +30,7 @@ ${body}
 </body>
 </html>`;
 }
-
+// define routes and their corresponding HTML content
 const routes = {
   '/': page(
     'Home',
@@ -39,7 +49,7 @@ const routes = {
   <p>Email: delallarteangelo21@gmail.com</p>`
   ),
 };
-
+// create the HTTP server
 const server = http.createServer((req, res) => {
   // Ignore any query string (e.g. /about?x=1)
   const { pathname } = new URL(req.url, `http://${req.headers.host}`);
