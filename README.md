@@ -26,14 +26,14 @@ The activities are organized into two sets, each in its own folder on the `main`
 
 | Activity | Description | Folder |
 |---|---|---|
-| N4 - Basic HTTP Server | Building a basic web server with the built-in `http` module, with different pages and a 404 response. | [Open N4](https://https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n4-server) |
+| N4 - Basic HTTP Server | Building a basic web server with the built-in `http` module, with different pages and a 404 response. | [Open N4](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n4-server) |
 | N5 - REST-style API | Creating a students API with GET, POST, PUT, and DELETE endpoints using JSON data. | [Open N5](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n5-api) |
 | N6 - Middleware and API Testing | Adding custom logger and JSON middleware to the API and testing every endpoint. | [Open N6](https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte/tree/main/set2/n6-middleware) |
 
 ## How to Run the Activities
 
 1. Install [Node.js](https://nodejs.org/).
-2. Clone this repository:
+2. Clone this repository: 
 
    ```bash
    git clone https://github.com/delallarteangelo/ELEC3-Nodejs-DelaLlarte.git
